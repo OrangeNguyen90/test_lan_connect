@@ -1,0 +1,8 @@
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {"label": "Test LAN Monitor Pro", "type": "process", "command": "${workspaceFolder}/.venv/Scripts/python.exe", "args": ["-m", "pytest", "-q"], "group": "test", "problemMatcher": []},
+    {"label": "Run LAN Monitor Pro", "type": "process", "command": "${workspaceFolder}/.venv/Scripts/python.exe", "args": ["-m", "lan_monitor.app"], "problemMatcher": []},
+    {"label": "Build LAN Monitor Pro", "type": "process", "command": "${workspaceFolder}/.venv/Scripts/python.exe", "args": ["-m", "PyInstaller", "--noconfirm", "--windowed", "--name", "LAN Monitor Pro", "--paths", "src", "launcher.py"], "group": "build", "problemMatcher": []}
+  ]
+}
